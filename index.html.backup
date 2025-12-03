@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balaji Tamilselvan - Data Scientist Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Balaji.DS</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="greeting">Hello, I'm</span>
+                <h1 class="name">Balaji Tamilselvan</h1>
+                <h2 class="title">Aspiring Data Scientist & Kotlin Developer</h2>
+                <p class="bio-short">Passionate Kotlin developer and aspiring Data Scientist. Skilled in building
+                    efficient applications and applying machine learning techniques to create intelligent systems.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/profile_picture.jpeg" alt="Balaji Tamilselvan" class="profile-img">
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I am a passionate Kotlin developer with experience in building efficient applications and
+                        exploring modern development ecosystems.
+                        I am also skilled in C++ programming for performance-driven solutions. As an aspiring Data
+                        Scientist, I apply analytical and machine learning
+                        techniques to create intelligent systems.
+                    </p>
+                    <div class="skills">
+                        <span class="skill-tag">Kotlin</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Android SDK</span>
+                        <span class="skill-tag">Jetpack Compose</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Keras</span>
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">SQLite</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">Git/GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023 - 2027</div>
+                    <div class="timeline-content">
+                        <h3>B.Tech in Artificial Intelligence & Data Science</h3>
+                        <h4>SRM TRP Engineering College, Trichy</h4>
+                        <p>CGPA: 8.2/10</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <!-- Experience Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Internship</div>
+                    <div class="timeline-content">
+                        <h3>Artificial Intelligence and Green Technology</h3>
+                        <h4>Edunet Foundation</h4>
+                        <p>Gained experience in AI applications and sustainable technology.</p>
+                    </div>
+                </div>
+                <!-- Experience Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Internship</div>
+                    <div class="timeline-content">
+                        <h3>AI and Cloud Technologies</h3>
+                        <h4>Edunet Foundation IBM SkillBuild</h4>
+                        <p>Worked with cloud technologies and AI tools.</p>
+                    </div>
+                </div>
+                <!-- Experience Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Virtual Internship</div>
+                    <div class="timeline-content">
+                        <h3>Data Science Virtual Internship</h3>
+                        <h4>CodSoft</h4>
+                        <p>Completed data science projects and tasks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder-small">Potato Disease</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Potato Disease Image Classification</h3>
+                        <p>Developed a CNN-based model using TensorFlow and OpenCV to classify potato leaf diseases.
+                            Applied image preprocessing and augmentation for better accuracy. Built an interface to
+                            upload images and display predictions.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub Link</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder-small">House Price</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>House Price Prediction</h3>
+                        <p>Implemented regression models for house price prediction using Scikit-learn and Pandas.
+                            Performed data cleaning, feature engineering, and evaluation.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub Link</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder-small">Face Recognition</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Face Recognition System</h3>
+                        <p>Developed a real-time face recognition system using OpenCV and FaceNet. Integrated facial
+                            detection, encoding, and matching for identification.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub Link</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications & Achievements</h2>
+            <div class="certs-grid">
+                <!-- AWS Certificates -->
+                <div class="cert-card">
+                    <img src="Certification/1860_3_7098127_1740039191_AWS Course Completion Certificate_page_1.jpg"
+                        alt="AWS Course Completion">
+                    <h3>AWS Course Completion</h3>
+                    <p>AWS Training & Certification</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/21066_5_7098127_1740038888_AWS Skill Builder Course Completion Certificate_page_1.jpg"
+                        alt="AWS Skill Builder">
+                    <h3>AWS Skill Builder Course</h3>
+                    <p>AWS Training & Certification</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/21072_5_7098127_1740038593_AWS Skill Builder Course Completion Certificate_page_1.jpg"
+                        alt="AWS Skill Builder">
+                    <h3>AWS Skill Builder Course</h3>
+                    <p>AWS Training & Certification</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/21077_5_7098127_1740038158_AWS Skill Builder Course Completion Certificate_page_1.jpg"
+                        alt="AWS Skill Builder">
+                    <h3>AWS Skill Builder Course</h3>
+                    <p>AWS Training & Certification</p>
+                </div>
+
+                <!-- Competitions -->
+                <div class="cert-card">
+                    <img src="Certification/Certificate - E-quiz- World IP day 2024- Balaji _page_1.jpg"
+                        alt="World IP Day E-quiz">
+                    <h3>World IP Day E-quiz</h3>
+                    <p>Certificate of Appreciation</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/TNSCST- PIC - Certificate - Online Essay Competition - World IP day 2024 - Balaji _page_1.jpg"
+                        alt="Online Essay Competition">
+                    <h3>Online Essay Competition</h3>
+                    <p>TNSCST - PIC</p>
+                </div>
+
+                <!-- Course Completions -->
+                <div class="cert-card">
+                    <img src="Certification/LUECGPTFEB1251141_page_1.jpg" alt="Course Completion">
+                    <h3>Course Completion</h3>
+                    <p>LUECGPTFEB1251141</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/LUEDSFEB1251095_page_1.jpg" alt="Course Completion">
+                    <h3>Course Completion</h3>
+                    <p>LUEDSFEB1251095</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/LUEEXLFEB1251148_page_1.jpg" alt="Course Completion">
+                    <h3>Course Completion</h3>
+                    <p>LUEEXLFEB1251148</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/LUEGGMAR1251052_page_1.jpg" alt="Course Completion">
+                    <h3>Course Completion</h3>
+                    <p>LUEGGMAR1251052</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/LUESQLJAN1252354_page_1.jpg" alt="Course Completion">
+                    <h3>Course Completion</h3>
+                    <p>LUESQLJAN1252354</p>
+                </div>
+
+                <!-- Other Certificates -->
+                <span class="skill-tag">Android SDK</span>
+                <span class="skill-tag">Jetpack Compose</span>
+                <span class="skill-tag">TensorFlow</span>
+                <span class="skill-tag">Keras</span>
+                <span class="skill-tag">OpenCV</span>
+                <span class="skill-tag">Pandas</span>
+                <span class="skill-tag">Scikit-learn</span>
+                <span class="skill-tag">SQLite</span>
+                <span class="skill-tag">Firebase</span>
+                <span class="skill-tag">PostgreSQL</span>
+                <span class="skill-tag">Git/GitHub</span>
+            </div>
+        </div>
+        </div>
+        </div>
+    </section>
+
+    <section id="education" class="section education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023 - 2027</div>
+                    <div class="timeline-content">
+                        <h3>B.Tech in Artificial Intelligence & Data Science</h3>
+                        <h4>SRM TRP Engineering College, Trichy</h4>
+                        <p>CGPA: 8.2/10</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <!-- Experience Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Internship</div>
+                    <div class="timeline-content">
+                        <h3>Artificial Intelligence and Green Technology</h3>
+                        <h4>Edunet Foundation</h4>
+                        <p>Gained experience in AI applications and sustainable technology.</p>
+                    </div>
+                </div>
+                <!-- Experience Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Internship</div>
+                    <div class="timeline-content">
+                        <h3>AI and Cloud Technologies</h3>
+                        <h4>Edunet Foundation IBM SkillBuild</h4>
+                        <p>Worked with cloud technologies and AI tools.</p>
+                    </div>
+                </div>
+                <!-- Experience Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Virtual Internship</div>
+                    <div class="timeline-content">
+                        <h3>Data Science Virtual Internship</h3>
+                        <h4>CodSoft</h4>
+                        <p>Completed data science projects and tasks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder-small">Potato Disease</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Potato Disease Image Classification</h3>
+                        <p>Developed a CNN-based model using TensorFlow and OpenCV to classify potato leaf diseases.
+                            Applied image preprocessing and augmentation for better accuracy. Built an interface to
+                            upload images and display predictions.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub Link</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder-small">House Price</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>House Price Prediction</h3>
+                        <p>Implemented regression models for house price prediction using Scikit-learn and Pandas.
+                            Performed data cleaning, feature engineering, and evaluation.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub Link</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="img-placeholder-small">Face Recognition</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Face Recognition System</h3>
+                        <p>Developed a real-time face recognition system using OpenCV and FaceNet. Integrated facial
+                            detection, encoding, and matching for identification.</p>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub Link</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications & Achievements</h2>
+            <div class="certs-grid">
+                <!-- AWS Certificates -->
+                <div class="cert-card">
+                    <img src="Certification/1860_3_7098127_1740039191_AWS Course Completion Certificate_page_1.jpg"
+                        alt="AWS Course Completion">
+                    <h3>AWS Course Completion</h3>
+                    <p>AWS Training & Certification</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/21066_5_7098127_1740038888_AWS Skill Builder Course Completion Certificate_page_1.jpg"
+                        alt="AWS Skill Builder">
+                    <h3>AWS Skill Builder Course</h3>
+                    <p>AWS Training & Certification</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/21072_5_7098127_1740038593_AWS Skill Builder Course Completion Certificate_page_1.jpg"
+                        alt="AWS Skill Builder">
+                    <h3>AWS Skill Builder Course</h3>
+                    <p>AWS Training & Certification</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/21077_5_7098127_1740038158_AWS Skill Builder Course Completion Certificate_page_1.jpg"
+                        alt="AWS Skill Builder">
+                    <h3>AWS Skill Builder Course</h3>
+                    <p>AWS Training & Certification</p>
+                </div>
+
+                <!-- Competitions -->
+                <div class="cert-card">
+                    <img src="Certification/Certificate - E-quiz- World IP day 2024- Balaji _page_1.jpg"
+                        alt="World IP Day E-quiz">
+                    <h3>World IP Day E-quiz</h3>
+                    <p>Certificate of Appreciation</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/TNSCST- PIC - Certificate - Online Essay Competition - World IP day 2024 - Balaji _page_1.jpg"
+                        alt="Online Essay Competition">
+                    <h3>Online Essay Competition</h3>
+                    <p>TNSCST - PIC</p>
+                </div>
+
+                <!-- Course Completions -->
+                <div class="cert-card">
+                    <img src="Certification/LUECGPTFEB1251141_page_1.jpg" alt="Course Completion">
+                    <h3>Course Completion</h3>
+                    <p>LUECGPTFEB1251141</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/LUEDSFEB1251095_page_1.jpg" alt="Course Completion">
+                    <h3>Course Completion</h3>
+                    <p>LUEDSFEB1251095</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/LUEEXLFEB1251148_page_1.jpg" alt="Course Completion">
+                    <h3>Course Completion</h3>
+                    <p>LUEEXLFEB1251148</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/LUEGGMAR1251052_page_1.jpg" alt="Course Completion">
+                    <h3>Course Completion</h3>
+                    <p>LUEGGMAR1251052</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/LUESQLJAN1252354_page_1.jpg" alt="Course Completion">
+                    <h3>Course Completion</h3>
+                    <p>LUESQLJAN1252354</p>
+                </div>
+
+                <!-- Other Certificates -->
+                <div class="cert-card">
+                    <img src="Certification/TRP24CSECON-144_page_1.jpg" alt="Conference Participation">
+                    <h3>Conference Participation</h3>
+                    <p>TRP24CSECON-144</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/Certificate for Balaji T_page_1.jpg" alt="Certificate of Achievement">
+                    <h3>Certificate of Achievement</h3>
+                    <p>Balaji T</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/Certificate_268273_172_671pd_page_1.jpg" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/Balaji_1_page_1.jpg" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Balaji Tamilselvan</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/Balaji_2_page_1.jpg" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Balaji Tamilselvan</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/Balaji_page_1.jpg" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Balaji Tamilselvan</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/balaji_2 (1)_page_1.jpg" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Balaji Tamilselvan</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_page_1.jpg" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/DocScanner 27-Jan-2025 11-45 am_page_1.jpg" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+
+                <!-- Certificate Series 1 -->
+                <div class="cert-card">
+                    <img src="Certification/certificate_1.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_2.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_3.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_4.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_5.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_6.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_7.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_8.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_9.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_10.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+
+                <!-- Certificate Batch 2 -->
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch2_1.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch2_2.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch2_3.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch2_4.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch2_5.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch2_6.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch2_7.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch2_8.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+
+                <!-- Certificate Batch 3 -->
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch3_1.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch3_2.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch3_3.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch3_4.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch3_5.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch3_6.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch3_7.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch3_8.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch3_9.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch3_10.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+
+                <!-- Certificate Batch 4 -->
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch4_1.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch4_2.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch4_3.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch4_4.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch4_5.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch4_6.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch4_7.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+                <div class="cert-card">
+                    <img src="Certification/certificate_batch4_8.png" alt="Certificate">
+                    <h3>Certificate</h3>
+                    <p>Achievement</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>Trichy, Tamil Nadu</p>
+                </div>
+                <div class="contact-info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <p>9043829931</p>
+                </div>
+                <div class="contact-info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <p>tamilbalaji006@gmail.com</p>
+                </div>
+
+                <div class="social-links" style="margin-top: 2rem;">
+                    <a href="https://www.linkedin.com/in/balaji-tamilselvan-2b7245292" target="_blank"
+                        class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:tamilbalaji006@gmail.com" class="social-btn"><i
+                            class="fa-solid fa-envelope"></i></a>
+                    <a href="#" class="social-btn"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <a href="mailto:tamilbalaji006@gmail.com" class="btn btn-primary big-btn">Send Email</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2025 Balaji Tamilselvan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
