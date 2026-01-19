@@ -3,7 +3,7 @@
 Personal portfolio website showcasing my work as a Data Scientist and Kotlin/C++ Developer.
 
 ## 🚀 Live Demo
-Visit: [https://balajitamilselvan.github.io/portfolio](https://balajitamilselvan.github.io/portfolio)
+Visit: [https://balajitamilselvan.github.io/portfolio](https://balajitamilselvan.github.io/Portfolio/)
 
 ## 💼 About
 This portfolio features:
@@ -26,3 +26,4 @@ This portfolio features:
 
 ## 📄 License
 © 2025 Balaji Tamilselvan. All rights reserved.
+
